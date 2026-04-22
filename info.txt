@@ -1,1 +1,2 @@
 Este archivo ha sido creado como parte de la práctica de Git.
+Este es el segundo cambio realizado en el archivo info.txt.
